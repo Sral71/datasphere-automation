@@ -1,0 +1,34 @@
+{
+  "spaces": [
+    {
+      "spaceDefinition": {
+        "label": "SALES_ANALYTICS",
+        "type": "SAP",
+        "version": "1",
+        "members": [],
+        "dbodtEnabled": false,
+        "auditLogEnabled": false,
+        "forceLocalTables": false,
+        "businessEventEnabled": false,
+        "enableDataLake": false,
+        "storage": 50,
+        "disk": 200
+      }
+    },
+    {
+      "spaceDefinition": {
+        "label": "FINANCE_REPORTING",
+        "type": "SAP",
+        "version": "1",
+        "members": [],
+        "dbodtEnabled": false,
+        "auditLogEnabled": true,
+        "forceLocalTables": false,
+        "businessEventEnabled": false,
+        "enableDataLake": false,
+        "storage": 100,
+        "disk": 500
+      }
+    }
+  ]
+}

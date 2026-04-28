@@ -1,0 +1,8 @@
+requests>=2.31.0
+python-dotenv>=1.0.0
+pydantic>=2.5.0
+rich>=13.7.0        # pretty console output / tables
+click>=8.1.7        # CLI entry-points for scripts
+pytest>=7.4.0
+pytest-mock>=3.12.0
+responses>=0.24.1   # mock HTTP in tests

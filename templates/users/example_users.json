@@ -1,0 +1,23 @@
+{
+  "users": [
+    {
+      "userName": "alice.johnson",
+      "displayName": "Alice Johnson",
+      "email": "alice.johnson@company.com",
+      "roles": ["DWC_ADMIN"],
+      "spaceAssignments": [
+        { "spaceId": "SALES_ANALYTICS", "role": "DWC_SPACE_ADMIN" }
+      ]
+    },
+    {
+      "userName": "charlie.brown",
+      "displayName": "Charlie Brown",
+      "email": "charlie.brown@company.com",
+      "roles": ["DWC_VIEWER"],
+      "spaceAssignments": [
+        { "spaceId": "SALES_ANALYTICS", "role": "DWC_VIEWER" },
+        { "spaceId": "FINANCE_REPORTING", "role": "DWC_MODELER" }
+      ]
+    }
+  ]
+}

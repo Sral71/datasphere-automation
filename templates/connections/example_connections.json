@@ -1,0 +1,32 @@
+{
+  "connections": [
+    {
+      "connectionId": "PROD_S4_HANA",
+      "spaceId": "SALES_ANALYTICS",
+      "type": "ABAP",
+      "description": "Production SAP S/4HANA connection",
+      "connectionProperties": {
+        "host": "s4h-prod.company.com",
+        "port": "50013",
+        "client": "100",
+        "user": "${SAP_USER}",
+        "password": "${SAP_PASS}",
+        "ssl": true
+      }
+    },
+    {
+      "connectionId": "SNOWFLAKE_WH",
+      "spaceId": "SALES_ANALYTICS",
+      "type": "Snowflake",
+      "description": "Snowflake data warehouse",
+      "connectionProperties": {
+        "account": "xy12345.us-east-1",
+        "warehouse": "COMPUTE_WH",
+        "database": "DATASPHERE_DB",
+        "schema": "STAGING",
+        "user": "${SF_USER}",
+        "password": "${SF_PASS}"
+      }
+    }
+  ]
+}
